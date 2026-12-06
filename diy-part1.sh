@@ -32,6 +32,7 @@ touch files/etc/Lee_version
 cat>> package/base-files/files/lib/upgrade/keep.d/base-files-essential<<-EOF
 /etc/config/dhcp
 /etc/adguardhome/work/data/filters/
+/etc/tailscale/
 EOF
 
 
